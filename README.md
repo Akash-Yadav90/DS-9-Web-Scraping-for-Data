@@ -67,7 +67,17 @@ The final dataset contains six fields:
 | availability | Stock availability |
 | product_url | Book product page URL |
 | image_url | Book image URL |
+### 1. Book Rating Distribution
 
+![Rating Distribution](screenshots/rating_distribution.png)
+
+### 2. Book Price Distribution
+
+![Price Distribution](screenshots/price_distribution.png)
+
+### 3. Book Availability Distribution
+
+![Availability Distribution](screenshots/availability_distribution.png)
 ## ⚙️ Web Scraping Methodology
 
 1. Sent HTTP requests using the Requests library.
