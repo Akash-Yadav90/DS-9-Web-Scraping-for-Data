@@ -13,16 +13,19 @@ The project uses Requests and BeautifulSoup to extract book information across m
 
 ## 📌 Project Overview
 
-This project demonstrates the complete web scraping workflow:
-
-- Extracting data from a publicly accessible practice website.
-- Implementing pagination to collect records from multiple pages.
-- Cleaning and validating scraped data.
-- Exporting structured datasets into CSV and JSON.
-- Performing Exploratory Data Analysis (EDA).
-- Creating visualizations using Matplotlib.
+This project demonstrates a complete web scraping workflow, from collecting raw website data to cleaning, validating, analyzing, and visualizing the results.
 
 **Final Dataset: 1,000 Book Records**
+
+### Project Highlights
+
+- Extracted 1,000 book records.
+- Implemented multi-page scraping and pagination.
+- Collected six meaningful data fields.
+- Cleaned and validated the dataset using Pandas.
+- Exported data into CSV and JSON formats.
+- Performed Exploratory Data Analysis (EDA).
+- Created three data visualizations using Matplotlib.
 
 ---
 
@@ -85,7 +88,7 @@ DS-9-Web-Scraping-for-Data/
 
 The scraper successfully collected **1,000 book records** from Books to Scrape.
 
-The final dataset contains six meaningful fields:
+The final dataset contains six fields:
 
 | Column | Description |
 |---|---|
@@ -98,8 +101,8 @@ The final dataset contains six meaningful fields:
 
 ### Dataset Files
 
-- `data/books_data.csv` – Cleaned dataset in CSV format.
-- `data/books_data.json` – Cleaned dataset in JSON format.
+- `data/books_data.csv` – Dataset in CSV format.
+- `data/books_data.json` – Dataset in JSON format.
 
 ---
 
@@ -110,9 +113,9 @@ The project follows these steps:
 1. **HTTP Requests:** Used the Requests library to access the website.
 2. **HTML Parsing:** Used BeautifulSoup to parse website content.
 3. **Data Extraction:** Extracted book titles, prices, ratings, availability, and URLs.
-4. **Pagination:** Navigated through multiple pages to collect all available book records.
+4. **Pagination:** Navigated through multiple pages to collect book records.
 5. **Request Delay:** Implemented a two-second delay between page requests.
-6. **Data Storage:** Exported the collected records into CSV format.
+6. **Data Storage:** Exported the collected records into CSV and JSON formats.
 
 ---
 
@@ -130,7 +133,7 @@ The validation process included:
 - Validating the final dataset.
 - Exporting cleaned CSV and JSON files.
 
-**Validation Summary:**
+### Validation Summary
 
 | Validation | Result |
 |---|---:|
@@ -154,23 +157,23 @@ The collected dataset was analyzed using Pandas and Matplotlib.
 | Maximum Price | £59.99 |
 | Minimum Price | £10.00 |
 
-### ⭐ 1. Book Rating Distribution
+### 1. ⭐ Book Rating Distribution
 
 ![Book Rating Distribution](screenshots/rating_distribution.png)
 
 **Observation:** One-star ratings account for the largest group, with 226 books.
 
-### 💰 2. Book Price Distribution
+### 2. 💰 Book Price Distribution
 
 ![Book Price Distribution](screenshots/price_distribution.png)
 
 **Observation:** Book prices range from £10.00 to £59.99, with an average price of £35.07.
 
-### 📦 3. Book Availability Distribution
+### 3. 📦 Book Availability Distribution
 
 ![Book Availability Distribution](screenshots/availability_distribution.png)
 
-**Observation:** All 1,000 collected records were marked as in stock in this scraping snapshot. This reflects the data observed during collection, not permanent availability.
+**Observation:** All 1,000 collected records were marked as in stock in this scraping snapshot. This reflects availability during data collection, not permanent stock status.
 
 ---
 
@@ -277,12 +280,5 @@ Through this project, I gained practical experience in:
 B.Tech – Computer Science and Engineering  
 Specialization: Artificial Intelligence and Data Science
 
-- GitHub: [Akash-Yadav90](https://github.com/Akash-Yadav90)
-- Project Repository: [DS-9 Web Scraping for Data](https://github.com/Akash-Yadav90/DS-9-Web-Scraping-for-Data)
-
----
-
-⭐ If you find this project useful, consider giving the repository a star!
-
-**Project:** DS-9 – Web Scraping for Data  
-**Status:** Completed
+- GitHub Profile: [Akash-Yadav90](https://github.com/Akash-Yadav90)
+- Project Repository: [DS-9 Web Scraping for Data](https://github.com/Akash-Yadav90/DS-9-Web-Scraping
